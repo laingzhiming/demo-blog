@@ -4,35 +4,41 @@ server:
 spring:
   datasource:
     driver-class-name: com.mysql.cj.jdbc.Driver
-    # ?????
+    # 数据库连接 URL（MySQL）
     url: jdbc:mysql://8.163.62.58:3306/blog_db?useUnicode=true&characterEncoding=utf-8&serverTimezone=Asia/Shanghai
     username: root
-    password: 123456  # ? ??????MySQL??
+    password: 123456  # 数据库密码（请根据实际情况修改，生产环境请勿明文保存）
 
   data:
     redis:
-#      host: 127.0.0.1
       port: 16379
       password: 123456
-      host: 8.163.62.58 # ? ???? Redis IP (??????)
+      host: 8.163.62.58 # Redis 主机地址（示例 IP，可改为 127.0.0.1）
       database: 0
 
-# MP ?? (????? SQL ????????)
+  rabbitmq:
+    host: 8.163.62.58
+    port: 5672           # 👈 消息通讯端口
+    username: admin      # 👈 docker-compose 里配的用户名
+    password: 123456     # 👈 docker-compose 里配的密码
+    virtual-host: /      # 默认虚拟主机
+
+# MyBatis-Plus 配置（例如控制 SQL 日志输出）
 mybatis-plus:
   configuration:
     log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
 
-# ? ??????
+# 日志级别配置
 logging:
   level:
-    # 1.??????root ??????????
+    # 1. 设置根日志级别（默认）
     root: INFO
 
-    # 2.?????????????? DEBUG ????????
+    # 2. 项目包日志级别（可设置为 DEBUG 查看更多信息）
     com.zhiming.myblog: INFO
 
-    # 3.??????MyBatis-Plus ? mapper ???? DEBUG ???? SQL ??
+    # 3. mapper 包日志级别，设置为 DEBUG 可输出 SQL
     com.zhiming.myblog.mapper: DEBUG
 
-    # 4.??????Spring ????????????? WARN ????
+    # 4. Spring 框架相关日志级别，通常设置为 WARN
     org.springframework: WARN

@@ -12,18 +12,24 @@ import org.springframework.stereotype.Service;
 import java.util.concurrent.TimeUnit;
 
 /**
- * Service 实现类
+ * Service 实现类。
  * 核心点：
  * 1. 加 @Service 注解
- * 2. 继承 ServiceImpl<Mapper, Entity> -> 这样你就可以直接调用 baseMapper 或者 this.save()
+ * 2. 继承 ServiceImpl<Mapper, Entity> -> 可直接调用 baseMapper 或 this.save()
  * 3. 实现 IArticleService 接口
  */
 @Slf4j
 @Service
 public class ArticleServiceImpl extends ServiceImpl<ArticleMapper, Article> implements IArticleService {
+    /**
+     * Redis 字符串操作模板。
+     */
     @Autowired
     private StringRedisTemplate redisTemplate;
 
+    /**
+     * 先查 Redis，未命中再查数据库，并写回缓存。
+     */
     @Override
     public String getArticleTitleWithCache(Long id) {
         String redisKey = "article:title:" + id;

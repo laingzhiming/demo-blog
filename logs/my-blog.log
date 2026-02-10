@@ -153,3 +153,16 @@ io.netty.channel.ConnectTimeoutException: connection timed out after 10000 ms: /
 2026-02-10 16:42:13.830 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
 2026-02-10 16:42:13.890 [http-nio-8080-exec-1] INFO  c.zhiming.myblog.service.impl.ArticleServiceImpl - >>>> 🐢 走了 MySQL 数据库
 2026-02-10 16:42:23.439 [http-nio-8080-exec-2] INFO  c.zhiming.myblog.service.impl.ArticleServiceImpl - >>>> 🎯 命中 Redis 缓存
+2026-02-10 17:28:36.437 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-10 17:28:36.555 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-10 17:28:42.067 [main] INFO  com.zhiming.myblog.MyBlogApplication - Starting MyBlogApplication using Java 21.0.10 with PID 42332 (E:\myself\my-blog\target\classes started by Lenovo in E:\myself\my-blog)
+2026-02-10 17:28:42.069 [main] INFO  com.zhiming.myblog.MyBlogApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 17:28:43.070 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-10 17:28:43.074 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-10 17:28:43.074 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-02-10 17:28:43.128 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-10 17:28:44.149 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-10 17:28:44.508 [main] INFO  com.zhiming.myblog.MyBlogApplication - Started MyBlogApplication in 2.937 seconds (process running for 3.881)
+2026-02-10 17:30:43.906 [http-nio-8080-exec-2] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10 17:31:31.427 [http-nio-8080-exec-6] WARN  o.s.w.s.m.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
+2026-02-10 17:31:33.744 [http-nio-8080-exec-5] WARN  o.s.w.s.m.support.DefaultHandlerExceptionResolver - Resolved [org.springframework.web.HttpRequestMethodNotSupportedException: Request method 'GET' is not supported]
