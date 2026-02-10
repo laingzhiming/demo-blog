@@ -1,0 +1,155 @@
+2026-02-10 15:54:17.181 [main] INFO  com.zhiming.myblog.MyBlogApplication - Starting MyBlogApplication using Java 21.0.10 with PID 33336 (E:\myself\my-blog\target\classes started by Lenovo in E:\myself\my-blog)
+2026-02-10 15:54:17.183 [main] INFO  com.zhiming.myblog.MyBlogApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 15:54:18.059 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-10 15:54:18.062 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-10 15:54:18.062 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-02-10 15:54:18.115 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-10 15:54:18.894 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-10 15:54:18.918 [main] INFO  com.zhiming.myblog.MyBlogApplication - Started MyBlogApplication in 2.216 seconds (process running for 3.016)
+2026-02-10 15:54:33.015 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10 15:54:33.416 [http-nio-8080-exec-1] INFO  c.zhiming.myblog.service.impl.ArticleServiceImpl - >>>> 🎯 命中 Redis 缓存
+2026-02-10 15:55:53.897 [lettuce-nioEventLoop-4-1] INFO  io.lettuce.core.protocol.CommandHandler - null Unexpected exception during request: java.net.SocketException: Connection reset
+java.net.SocketException: Connection reset
+	at java.base/sun.nio.ch.SocketChannelImpl.throwConnectionReset(SocketChannelImpl.java:401)
+	at java.base/sun.nio.ch.SocketChannelImpl.read(SocketChannelImpl.java:434)
+	at io.netty.buffer.PooledByteBuf.setBytes(PooledByteBuf.java:255)
+	at io.netty.buffer.AbstractByteBuf.writeBytes(AbstractByteBuf.java:1132)
+	at io.netty.channel.socket.nio.NioSocketChannel.doReadBytes(NioSocketChannel.java:356)
+	at io.netty.channel.nio.AbstractNioByteChannel$NioByteUnsafe.read(AbstractNioByteChannel.java:151)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKey(NioEventLoop.java:788)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeysOptimized(NioEventLoop.java:724)
+	at io.netty.channel.nio.NioEventLoop.processSelectedKeys(NioEventLoop.java:650)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:562)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-10 15:55:53.954 [lettuce-eventExecutorLoop-1-1] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was /127.0.0.1:6379
+2026-02-10 15:55:53.961 [lettuce-nioEventLoop-4-2] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [127.0.0.1/<unresolved>:6379]: Connection refused: getsockopt: /127.0.0.1:6379
+2026-02-10 15:56:03.054 [lettuce-eventExecutorLoop-1-13] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 127.0.0.1/<unresolved>:6379
+2026-02-10 15:56:03.070 [lettuce-nioEventLoop-4-14] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [127.0.0.1/<unresolved>:6379]: Connection refused: getsockopt: /127.0.0.1:6379
+2026-02-10 15:56:11.353 [lettuce-eventExecutorLoop-1-14] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 127.0.0.1/<unresolved>:6379
+2026-02-10 15:56:11.378 [lettuce-nioEventLoop-4-15] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [127.0.0.1/<unresolved>:6379]: Connection refused: getsockopt: /127.0.0.1:6379
+2026-02-10 15:56:15.050 [main] INFO  com.zhiming.myblog.MyBlogApplication - Starting MyBlogApplication using Java 21.0.10 with PID 25776 (E:\myself\my-blog\target\classes started by Lenovo in E:\myself\my-blog)
+2026-02-10 15:56:15.051 [main] INFO  com.zhiming.myblog.MyBlogApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 15:56:15.931 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-10 15:56:15.933 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-10 15:56:15.934 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-02-10 15:56:15.979 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-10 15:56:16.711 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-10 15:56:16.736 [main] INFO  com.zhiming.myblog.MyBlogApplication - Started MyBlogApplication in 2.102 seconds (process running for 2.868)
+2026-02-10 15:56:29.890 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10 15:56:40.283 [http-nio-8080-exec-1] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis] with root cause
+io.netty.channel.ConnectTimeoutException: connection timed out after 10000 ms: /8.163.62.58:6379
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe$1.run(AbstractNioChannel.java:263)
+	at io.netty.util.concurrent.PromiseTask.runTask(PromiseTask.java:98)
+	at io.netty.util.concurrent.ScheduledFutureTask.run(ScheduledFutureTask.java:156)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute$$$capture(AbstractEventExecutor.java:166)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:472)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-10 16:14:52.502 [http-nio-8080-exec-3] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis] with root cause
+io.netty.channel.ConnectTimeoutException: connection timed out after 10000 ms: /8.163.62.58:6379
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe$1.run(AbstractNioChannel.java:263)
+	at io.netty.util.concurrent.PromiseTask.runTask(PromiseTask.java:98)
+	at io.netty.util.concurrent.ScheduledFutureTask.run(ScheduledFutureTask.java:156)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute$$$capture(AbstractEventExecutor.java:166)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:472)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-10 16:26:03.174 [main] INFO  com.zhiming.myblog.MyBlogApplication - Starting MyBlogApplication using Java 21.0.10 with PID 28516 (E:\myself\my-blog\target\classes started by Lenovo in E:\myself\my-blog)
+2026-02-10 16:26:03.176 [main] INFO  com.zhiming.myblog.MyBlogApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 16:26:04.042 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-10 16:26:04.046 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-10 16:26:04.047 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-02-10 16:26:04.099 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-10 16:26:04.820 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-10 16:26:04.844 [main] INFO  com.zhiming.myblog.MyBlogApplication - Started MyBlogApplication in 2.118 seconds (process running for 2.929)
+2026-02-10 16:26:11.632 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10 16:26:21.961 [http-nio-8080-exec-1] ERROR o.a.c.c.C.[.[localhost].[/].[dispatcherServlet] - Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception [Request processing failed: org.springframework.data.redis.RedisConnectionFailureException: Unable to connect to Redis] with root cause
+io.netty.channel.ConnectTimeoutException: connection timed out after 10000 ms: /8.163.62.58:16379
+	at io.netty.channel.nio.AbstractNioChannel$AbstractNioUnsafe$1.run(AbstractNioChannel.java:263)
+	at io.netty.util.concurrent.PromiseTask.runTask(PromiseTask.java:98)
+	at io.netty.util.concurrent.ScheduledFutureTask.run(ScheduledFutureTask.java:156)
+	at io.netty.util.concurrent.AbstractEventExecutor.runTask(AbstractEventExecutor.java:173)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute$$$capture(AbstractEventExecutor.java:166)
+	at io.netty.util.concurrent.AbstractEventExecutor.safeExecute(AbstractEventExecutor.java)
+	at io.netty.util.concurrent.SingleThreadEventExecutor.runAllTasks(SingleThreadEventExecutor.java:472)
+	at io.netty.channel.nio.NioEventLoop.run(NioEventLoop.java:569)
+	at io.netty.util.concurrent.SingleThreadEventExecutor$4.run(SingleThreadEventExecutor.java:997)
+	at io.netty.util.internal.ThreadExecutorMap$2.run(ThreadExecutorMap.java:74)
+	at io.netty.util.concurrent.FastThreadLocalRunnable.run(FastThreadLocalRunnable.java:30)
+	at java.base/java.lang.Thread.run(Thread.java:1583)
+2026-02-10 16:31:29.626 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-10 16:31:30.227 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@43ccf365
+2026-02-10 16:31:30.228 [http-nio-8080-exec-3] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-10 16:31:30.299 [http-nio-8080-exec-3] INFO  c.zhiming.myblog.service.impl.ArticleServiceImpl - >>>> 🐢 走了 MySQL 数据库
+2026-02-10 16:31:49.221 [http-nio-8080-exec-4] INFO  c.zhiming.myblog.service.impl.ArticleServiceImpl - >>>> 🎯 命中 Redis 缓存
+2026-02-10 16:32:34.927 [lettuce-eventExecutorLoop-1-2] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was /8.163.62.58:16379
+2026-02-10 16:32:37.041 [lettuce-nioEventLoop-4-3] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:32:41.512 [lettuce-eventExecutorLoop-1-5] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:32:43.624 [lettuce-nioEventLoop-4-6] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:32:48.215 [lettuce-eventExecutorLoop-1-8] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:32:50.316 [lettuce-nioEventLoop-4-9] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:32:55.612 [lettuce-eventExecutorLoop-1-11] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:32:57.692 [lettuce-nioEventLoop-4-12] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:33:03.216 [lettuce-eventExecutorLoop-1-13] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:33:05.429 [lettuce-nioEventLoop-4-14] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:33:09.606 [lettuce-eventExecutorLoop-1-14] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:33:11.719 [lettuce-nioEventLoop-4-15] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:33:20.006 [lettuce-eventExecutorLoop-1-15] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:33:22.119 [lettuce-nioEventLoop-4-16] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:33:38.513 [lettuce-eventExecutorLoop-1-18] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:33:40.619 [lettuce-nioEventLoop-4-17] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:34:10.711 [lettuce-eventExecutorLoop-1-10] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:34:12.854 [lettuce-nioEventLoop-4-18] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:34:42.907 [lettuce-eventExecutorLoop-1-13] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:34:44.997 [lettuce-nioEventLoop-4-19] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:35:15.022 [lettuce-eventExecutorLoop-1-15] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:35:17.122 [lettuce-nioEventLoop-4-20] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:35:47.216 [lettuce-eventExecutorLoop-1-17] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:35:49.308 [lettuce-nioEventLoop-4-1] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:36:19.422 [lettuce-eventExecutorLoop-1-19] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:36:21.554 [lettuce-nioEventLoop-4-2] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:36:51.612 [lettuce-eventExecutorLoop-1-1] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:36:53.737 [lettuce-nioEventLoop-4-3] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:37:23.822 [lettuce-eventExecutorLoop-1-3] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:37:25.911 [lettuce-nioEventLoop-4-4] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:37:56.014 [lettuce-eventExecutorLoop-1-5] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:37:58.122 [lettuce-nioEventLoop-4-5] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:38:28.225 [lettuce-eventExecutorLoop-1-7] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:38:30.297 [lettuce-nioEventLoop-4-6] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:39:00.319 [lettuce-eventExecutorLoop-1-9] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:39:02.419 [lettuce-nioEventLoop-4-7] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:39:32.524 [lettuce-eventExecutorLoop-1-11] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:39:34.618 [lettuce-nioEventLoop-4-8] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:40:04.727 [lettuce-eventExecutorLoop-1-13] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:40:06.818 [lettuce-nioEventLoop-4-9] WARN  io.lettuce.core.protocol.ConnectionWatchdog - Cannot reconnect to [8.163.62.58/<unresolved>:16379]: Connection refused: getsockopt: /8.163.62.58:16379
+2026-02-10 16:40:36.916 [lettuce-eventExecutorLoop-1-15] INFO  io.lettuce.core.protocol.ConnectionWatchdog - Reconnecting, last destination was 8.163.62.58/<unresolved>:16379
+2026-02-10 16:40:36.959 [lettuce-nioEventLoop-4-10] INFO  io.lettuce.core.protocol.ReconnectionHandler - Reconnected to 8.163.62.58/<unresolved>:16379
+2026-02-10 16:42:03.257 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-10 16:42:03.261 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
+2026-02-10 16:42:05.496 [main] INFO  com.zhiming.myblog.MyBlogApplication - Starting MyBlogApplication using Java 21.0.10 with PID 34588 (E:\myself\my-blog\target\classes started by Lenovo in E:\myself\my-blog)
+2026-02-10 16:42:05.498 [main] INFO  com.zhiming.myblog.MyBlogApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-10 16:42:06.400 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Initializing ProtocolHandler ["http-nio-8080"]
+2026-02-10 16:42:06.403 [main] INFO  org.apache.catalina.core.StandardService - Starting service [Tomcat]
+2026-02-10 16:42:06.403 [main] INFO  org.apache.catalina.core.StandardEngine - Starting Servlet engine: [Apache Tomcat/10.1.31]
+2026-02-10 16:42:06.448 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring embedded WebApplicationContext
+2026-02-10 16:42:07.177 [main] INFO  org.apache.coyote.http11.Http11NioProtocol - Starting ProtocolHandler ["http-nio-8080"]
+2026-02-10 16:42:07.200 [main] INFO  com.zhiming.myblog.MyBlogApplication - Started MyBlogApplication in 2.159 seconds (process running for 2.955)
+2026-02-10 16:42:12.979 [http-nio-8080-exec-1] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/] - Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-02-10 16:42:13.407 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-10 16:42:13.828 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@d530ea9
+2026-02-10 16:42:13.830 [http-nio-8080-exec-1] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-10 16:42:13.890 [http-nio-8080-exec-1] INFO  c.zhiming.myblog.service.impl.ArticleServiceImpl - >>>> 🐢 走了 MySQL 数据库
+2026-02-10 16:42:23.439 [http-nio-8080-exec-2] INFO  c.zhiming.myblog.service.impl.ArticleServiceImpl - >>>> 🎯 命中 Redis 缓存
